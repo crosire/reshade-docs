@@ -217,9 +217,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a41accc4d81ccf1a0d917b2e491ef7310"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1device.html#a41accc4d81ccf1a0d917b2e491ef7310">get_property</a> (<a class="el" href="namespacereshade_1_1api.html#af23056ea38b16e0e823d9e4a14f80567">device_properties</a> property, void *data) const =0</td></tr>
 <tr class="memdesc:a41accc4d81ccf1a0d917b2e491ef7310"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets data for a <em>property</em>  of this device.  <a href="structreshade_1_1api_1_1device.html#a41accc4d81ccf1a0d917b2e491ef7310">More...</a><br /></td></tr>
 <tr class="separator:a41accc4d81ccf1a0d917b2e491ef7310"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92e87db19e1c170d397e27a9ccc45717"><td class="memItemLeft" align="right" valign="top">virtual uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1device.html#a92e87db19e1c170d397e27a9ccc45717">get_resource_view_gpu_address</a> (<a class="el" href="structreshade_1_1api_1_1resource__view.html">resource_view</a> view) const =0</td></tr>
-<tr class="memdesc:a92e87db19e1c170d397e27a9ccc45717"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the GPU address for a resource view.  <a href="structreshade_1_1api_1_1device.html#a92e87db19e1c170d397e27a9ccc45717">More...</a><br /></td></tr>
-<tr class="separator:a92e87db19e1c170d397e27a9ccc45717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a604a83e82c30a93628de283f55989ba5"><td class="memItemLeft" align="right" valign="top">virtual uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1device.html#a604a83e82c30a93628de283f55989ba5">get_resource_gpu_address</a> (<a class="el" href="structreshade_1_1api_1_1resource.html">resource</a> buffer) const =0</td></tr>
+<tr class="memdesc:a604a83e82c30a93628de283f55989ba5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the GPU address for a buffer resource.  <a href="structreshade_1_1api_1_1device.html#a604a83e82c30a93628de283f55989ba5">More...</a><br /></td></tr>
+<tr class="separator:a604a83e82c30a93628de283f55989ba5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a649ca938325986d3d414d38cedfcfd57"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1device.html#a649ca938325986d3d414d38cedfcfd57">get_acceleration_structure_size</a> (<a class="el" href="namespacereshade_1_1api.html#a1ed6b36717133a7fcfde6ca974064f10">acceleration_structure_type</a> type, <a class="el" href="namespacereshade_1_1api.html#aa55963207d90079684f1dc9961dd15ea">acceleration_structure_build_flags</a> flags, uint32_t input_count, const <a class="el" href="structreshade_1_1api_1_1acceleration__structure__build__input.html">acceleration_structure_build_input</a> *inputs, uint64_t *out_size, uint64_t *out_build_scratch_size, uint64_t *out_update_scratch_size) const =0</td></tr>
 <tr class="memdesc:a649ca938325986d3d414d38cedfcfd57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the required acceleration structure size needed to build the specified data.  <a href="structreshade_1_1api_1_1device.html#a649ca938325986d3d414d38cedfcfd57">More...</a><br /></td></tr>
 <tr class="separator:a649ca938325986d3d414d38cedfcfd57"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -236,18 +236,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a62c6353765e5d7d017128f0acdfe1b9d">set_private_data</a> (const uint8_t guid[16], const uint64_t data)=0</td></tr>
 <tr class="memdesc:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores a user-defined 64-bit value in the object and associates it with the specified <em>guid</em> .  <a href="structreshade_1_1api_1_1api__object.html#a62c6353765e5d7d017128f0acdfe1b9d">More...</a><br /></td></tr>
 <tr class="separator:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
-<tr class="memitem:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#aa51908da4b59744bb29d2d34a85f96ea">get_private_data</a> () const</td></tr>
-<tr class="memdesc:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a reference to user-defined data from the object that was previously allocated via <a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa" title="Allocates user-defined data and stores it in the object.">create_private_data</a>.  <a href="structreshade_1_1api_1_1api__object.html#aa51908da4b59744bb29d2d34a85f96ea">More...</a><br /></td></tr>
-<tr class="separator:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
-<tr class="memitem:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa">create_private_data</a> (Args &amp;&amp;... args)</td></tr>
-<tr class="memdesc:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates user-defined data and stores it in the object.  <a href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa">More...</a><br /></td></tr>
-<tr class="separator:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
-<tr class="memitem:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a9be856f3ade1bbe22f661830d688720d">destroy_private_data</a> ()</td></tr>
-<tr class="memdesc:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees user-defined data that was previously allocated via <a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa" title="Allocates user-defined data and stores it in the object.">create_private_data</a>.  <a href="structreshade_1_1api_1_1api__object.html#a9be856f3ade1bbe22f661830d688720d">More...</a><br /></td></tr>
-<tr class="separator:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#ac83e9fca09c7e3b421d9e1bec402edda">get_private_data</a> (const uint8_t guid[16]) const</td></tr>
+<tr class="separator:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A device, used for resource creation and global operations. </p>
@@ -936,6 +927,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a fence that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#a2dcf9fbf5715969fd63b45477906fa77" title="Creates a new fence synchronization object.">create_fence</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fence</td><td>Handle of the fence to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -964,6 +961,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a pipeline state object that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#aec37c4e800c7b8bbcaaceceacf891970" title="Creates a new pipeline state object.">create_pipeline</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pipeline</td><td>Handle of the pipeline state object to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -992,6 +995,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a pipeline layout that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#a93fcafa0886d2524ed095b62b61f3cd0" title="Creates a new pipeline layout.">create_pipeline_layout</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">layout</td><td>Handle of the pipeline layout to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1020,6 +1029,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a query heap that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#a13596c096666cb1bc31e0b565f22bc3b" title="Creates a new query heap.">create_query_heap</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">heap</td><td>Handle of the query heap to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1048,6 +1063,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a resource that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#ae239bacf4993286a23882d7ed28dca65" title="Allocates and creates a new resource.">create_resource</a> and frees its memory. Make sure the resource is no longer in use on the GPU (via any command list that may reference it and is still being executed) before doing this (e.g. with <a class="el" href="structreshade_1_1api_1_1command__queue.html#afdeba54d425d92eacaf8dbcece6d6b25" title="Waits for all issued GPU operations on this queue to finish before returning. This can be used to ens...">command_queue::wait_idle</a>) and never try to destroy resources created by the application! </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">resource</td><td>Handle of the resource to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1076,6 +1097,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a resource view that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#a324ed7dca08f806ccf0a2b125756b2d4" title="Creates a new resource view for the specified resource .">create_resource_view</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">view</td><td>Handle of the resource view to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1104,6 +1131,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Instantly destroys a sampler that was previously created via <a class="el" href="structreshade_1_1api_1_1device.html#aa373f310ab38acf7888818b70f3a9712" title="Creates a new sampler state object.">create_sampler</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sampler</td><td>Handle of the sampler to destroy. Passing a zero handle is valid and does nothing.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1132,6 +1165,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Frees a descriptor table that was previously allocated via <a class="el" href="structreshade_1_1api_1_1device.html#acca84e79c9ee85207f81a2c0c46356b7" title="Allocates a descriptor table from an internal descriptor heap.">allocate_descriptor_table</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">table</td><td>Handle of the descriptor table to free.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1170,6 +1209,13 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Frees one or more descriptor tables that were previously allocated via <a class="el" href="structreshade_1_1api_1_1device.html#ac12a2d2136325938cbbb04491bed002a" title="Allocates one or more descriptor tables from an internal descriptor heap.">allocate_descriptor_tables</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">count</td><td>Number of descriptor tables to free.</td></tr>
+    <tr><td class="paramname">tables</td><td>Pointer to the first element of an array of descriptor table handles with <em>count</em>  elements to free.</td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1613,6 +1659,41 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a604a83e82c30a93628de283f55989ba5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a604a83e82c30a93628de283f55989ba5">&#9670;&nbsp;</a></span>get_resource_gpu_address()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint64_t reshade::api::device::get_resource_gpu_address </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource.html">resource</a>&#160;</td>
+          <td class="paramname"><em>buffer</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the GPU address for a buffer resource. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buffer</td><td>Resource to query.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>GPU address of the resource, or zero in case of failure or when no fixed GPU address exists.</dd></dl>
+
+</div>
+</div>
 <a id="a0c5d2b79417962dc87009e0a63478e4e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0c5d2b79417962dc87009e0a63478e4e">&#9670;&nbsp;</a></span>get_resource_view_desc()</h2>
 
@@ -1638,41 +1719,6 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Gets the description of the specified resource view. </p>
-
-</div>
-</div>
-<a id="a92e87db19e1c170d397e27a9ccc45717"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92e87db19e1c170d397e27a9ccc45717">&#9670;&nbsp;</a></span>get_resource_view_gpu_address()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual uint64_t reshade::api::device::get_resource_view_gpu_address </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource__view.html">resource_view</a>&#160;</td>
-          <td class="paramname"><em>view</em></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Gets the GPU address for a resource view. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">view</td><td>Resource view to query.</td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>GPU address of the resource view, or zero in case of failure or when no fixed GPU address exists.</dd></dl>
 
 </div>
 </div>

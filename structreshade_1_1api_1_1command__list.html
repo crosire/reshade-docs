@@ -212,9 +212,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa5b1812380688731b5ba0b0a448db58e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1command__list.html#aa5b1812380688731b5ba0b0a448db58e">dispatch_mesh</a> (uint32_t group_count_x, uint32_t group_count_y, uint32_t group_count_z)=0</td></tr>
 <tr class="memdesc:aa5b1812380688731b5ba0b0a448db58e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a mesh shader dispatch.  <a href="structreshade_1_1api_1_1command__list.html#aa5b1812380688731b5ba0b0a448db58e">More...</a><br /></td></tr>
 <tr class="separator:aa5b1812380688731b5ba0b0a448db58e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4a0733f93fdfe14ae53323755d689ea8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1command__list.html#a4a0733f93fdfe14ae53323755d689ea8">dispatch_rays</a> (<a class="el" href="structreshade_1_1api_1_1resource.html">resource</a> raygen, uint64_t raygen_offset, uint64_t raygen_size, <a class="el" href="structreshade_1_1api_1_1resource.html">resource</a> miss, uint64_t miss_offset, uint64_t miss_size, uint64_t miss_stride, <a class="el" href="structreshade_1_1api_1_1resource.html">resource</a> hit_group, uint64_t hit_group_offset, uint64_t hit_group_size, uint64_t hit_group_stride, <a class="el" href="structreshade_1_1api_1_1resource.html">resource</a> callable, uint64_t callable_offset, uint64_t callable_size, uint64_t callable_stride, uint32_t width, uint32_t height, uint32_t depth)=0</td></tr>
-<tr class="memdesc:a4a0733f93fdfe14ae53323755d689ea8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a ray tracing dispatch.  <a href="structreshade_1_1api_1_1command__list.html#a4a0733f93fdfe14ae53323755d689ea8">More...</a><br /></td></tr>
-<tr class="separator:a4a0733f93fdfe14ae53323755d689ea8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae05bd78e3e0f5676637777455176ea67"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1command__list.html#ae05bd78e3e0f5676637777455176ea67">dispatch_rays</a> (uint64_t raygen_gpu_address, uint64_t raygen_size, uint64_t miss_gpu_address, uint64_t miss_size, uint64_t miss_stride, uint64_t hit_group_gpu_address, uint64_t hit_group_size, uint64_t hit_group_stride, uint64_t callable_gpu_address_offset, uint64_t callable_size, uint64_t callable_stride, uint32_t width, uint32_t height, uint32_t depth)=0</td></tr>
+<tr class="memdesc:ae05bd78e3e0f5676637777455176ea67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Performs a ray tracing dispatch.  <a href="structreshade_1_1api_1_1command__list.html#ae05bd78e3e0f5676637777455176ea67">More...</a><br /></td></tr>
+<tr class="separator:ae05bd78e3e0f5676637777455176ea67"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e9bbf9377777ba60d6bc12ab01782f5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1command__list.html#a7e9bbf9377777ba60d6bc12ab01782f5">copy_acceleration_structure</a> (<a class="el" href="structreshade_1_1api_1_1resource__view.html">resource_view</a> source, <a class="el" href="structreshade_1_1api_1_1resource__view.html">resource_view</a> dest, <a class="el" href="namespacereshade_1_1api.html#aa48a7127ac340d0b9bc058a5c31c67e7">acceleration_structure_copy_mode</a> mode)=0</td></tr>
 <tr class="memdesc:a7e9bbf9377777ba60d6bc12ab01782f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies or transforms data from the <em>source</em>  acceleration structure to the <em>dest</em> ination acceleration structure.  <a href="structreshade_1_1api_1_1command__list.html#a7e9bbf9377777ba60d6bc12ab01782f5">More...</a><br /></td></tr>
 <tr class="separator:a7e9bbf9377777ba60d6bc12ab01782f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -250,18 +250,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a62c6353765e5d7d017128f0acdfe1b9d">set_private_data</a> (const uint8_t guid[16], const uint64_t data)=0</td></tr>
 <tr class="memdesc:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores a user-defined 64-bit value in the object and associates it with the specified <em>guid</em> .  <a href="structreshade_1_1api_1_1api__object.html#a62c6353765e5d7d017128f0acdfe1b9d">More...</a><br /></td></tr>
 <tr class="separator:a62c6353765e5d7d017128f0acdfe1b9d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
-<tr class="memitem:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#aa51908da4b59744bb29d2d34a85f96ea">get_private_data</a> () const</td></tr>
-<tr class="memdesc:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a reference to user-defined data from the object that was previously allocated via <a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa" title="Allocates user-defined data and stores it in the object.">create_private_data</a>.  <a href="structreshade_1_1api_1_1api__object.html#aa51908da4b59744bb29d2d34a85f96ea">More...</a><br /></td></tr>
-<tr class="separator:aa51908da4b59744bb29d2d34a85f96ea inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
-<tr class="memitem:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa">create_private_data</a> (Args &amp;&amp;... args)</td></tr>
-<tr class="memdesc:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates user-defined data and stores it in the object.  <a href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa">More...</a><br /></td></tr>
-<tr class="separator:a29421644f5242129a8c8250683c39aaa inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
-<tr class="memitem:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#a9be856f3ade1bbe22f661830d688720d">destroy_private_data</a> ()</td></tr>
-<tr class="memdesc:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees user-defined data that was previously allocated via <a class="el" href="structreshade_1_1api_1_1api__object.html#a29421644f5242129a8c8250683c39aaa" title="Allocates user-defined data and stores it in the object.">create_private_data</a>.  <a href="structreshade_1_1api_1_1api__object.html#a9be856f3ade1bbe22f661830d688720d">More...</a><br /></td></tr>
-<tr class="separator:a9be856f3ade1bbe22f661830d688720d inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memTemplItemLeft" align="right" valign="top">T *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structreshade_1_1api_1_1api__object.html#ac83e9fca09c7e3b421d9e1bec402edda">get_private_data</a> (const uint8_t guid[16]) const</td></tr>
+<tr class="separator:ac83e9fca09c7e3b421d9e1bec402edda inherit pub_methods_structreshade_1_1api_1_1api__object"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A command list, used to enqueue render commands on the CPU, before later executing them in a command queue. </p>
@@ -2295,8 +2286,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a4a0733f93fdfe14ae53323755d689ea8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a0733f93fdfe14ae53323755d689ea8">&#9670;&nbsp;</a></span>dispatch_rays()</h2>
+<a id="ae05bd78e3e0f5676637777455176ea67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae05bd78e3e0f5676637777455176ea67">&#9670;&nbsp;</a></span>dispatch_rays()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2307,14 +2298,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">virtual void reshade::api::command_list::dispatch_rays </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource.html">resource</a>&#160;</td>
-          <td class="paramname"><em>raygen</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">uint64_t&#160;</td>
-          <td class="paramname"><em>raygen_offset</em>, </td>
+          <td class="paramname"><em>raygen_gpu_address</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2325,14 +2310,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource.html">resource</a>&#160;</td>
-          <td class="paramname"><em>miss</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">uint64_t&#160;</td>
-          <td class="paramname"><em>miss_offset</em>, </td>
+          <td class="paramname"><em>miss_gpu_address</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2349,14 +2328,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource.html">resource</a>&#160;</td>
-          <td class="paramname"><em>hit_group</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">uint64_t&#160;</td>
-          <td class="paramname"><em>hit_group_offset</em>, </td>
+          <td class="paramname"><em>hit_group_gpu_address</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2373,14 +2346,8 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="structreshade_1_1api_1_1resource.html">resource</a>&#160;</td>
-          <td class="paramname"><em>callable</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">uint64_t&#160;</td>
-          <td class="paramname"><em>callable_offset</em>, </td>
+          <td class="paramname"><em>callable_gpu_address_offset</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -2430,10 +2397,10 @@ Public Member Functions</h2></td></tr>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacereshade_1_1api.html#ac1f75e72812269a7815296a0f248f9d0ab81ff79cf4b62f6bb20b890dacfd241c" title="Specifies whether ray tracing is supported. If this feature is not present, resource_view_type::accel...">device_caps::ray_tracing</a></dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">raygen</td><td>Buffer resource containing the ray generation shader handle to use.</td></tr>
-    <tr><td class="paramname">miss</td><td>Buffer resource containing the miss shader handles to use.</td></tr>
-    <tr><td class="paramname">hit_group</td><td>Buffer resource containing the hit group handles to use.</td></tr>
-    <tr><td class="paramname">callable</td><td>Buffer resource containing the callable shader handles to use.</td></tr>
+    <tr><td class="paramname">raygen_gpu_address</td><td>GPU address of the ray generation shader handle to use.</td></tr>
+    <tr><td class="paramname">miss_gpu_address</td><td>GPU address of the first miss shader handle to use.</td></tr>
+    <tr><td class="paramname">hit_group_gpu_address</td><td>GPU address of the first hit group handle to use.</td></tr>
+    <tr><td class="paramname">callable_gpu_address</td><td>GPU address of the first callable shader handle to use.</td></tr>
     <tr><td class="paramname">width</td><td>Width of the ray generation shader thread grid.</td></tr>
     <tr><td class="paramname">height</td><td>Height of the ray generation shader thread grid.</td></tr>
     <tr><td class="paramname">depth</td><td>Depth of the ray generation shader thread grid.</td></tr>

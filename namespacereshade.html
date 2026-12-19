@@ -246,6 +246,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><b>addon_event_traits&lt; addon_event::execute_command_list &gt;</b></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><b>addon_event_traits&lt; addon_event::finish_execute_command_list &gt;</b></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><b>addon_event_traits&lt; addon_event::execute_secondary_command_list &gt;</b></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><b>addon_event_traits&lt; addon_event::present &gt;</b></td></tr>
@@ -389,29 +391,31 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa3338cdcfc48cc06ab2a12754ef8f0b21">close_command_list</a>
 , <br />
 &#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa18cc3997f77dab4af507a3cfa891ee60">execute_command_list</a>
+, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aae46dc90d02505906320d1b9dbe650ff0">finish_execute_command_list</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa0445abed43e2b11b1b89fa6ca918a22c">execute_secondary_command_list</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa47ed49958e2500d72e305f85ed316c91">present</a>
-, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa3ccf7b9bd010f771b18f83f3b99ff7ad">finish_present</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa04be19cc4442590c57da9230b35751c0">set_fullscreen_state</a>
+&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa3ccf7b9bd010f771b18f83f3b99ff7ad">finish_present</a>
+, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa04be19cc4442590c57da9230b35751c0">set_fullscreen_state</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa0debd9c686ef45c9de4971096cc33498">reshade_present</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa493e32cfe5b57c202fdd8f0c3e3cee1f">reshade_begin_effects</a>
-, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aad2be28c5d0939ad0dae5bc68af595253">reshade_finish_effects</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa45dc76877dfd3bc8354d30b032e99cfc">reshade_reloaded_effects</a>
+&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aad2be28c5d0939ad0dae5bc68af595253">reshade_finish_effects</a>
+, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa45dc76877dfd3bc8354d30b032e99cfc">reshade_reloaded_effects</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa5bed8e74810d7c5e19630644c2c9b74f">reshade_set_uniform_value</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa152e970f4d55f18e729d66d00ca1c444">reshade_set_technique_state</a>
-, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa1c3cdb532fdbc3fedaf5c6513ae3de20">reshade_overlay</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa3be15235cdff3616d2bc387b4f59b729">reshade_screenshot</a>
+&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa1c3cdb532fdbc3fedaf5c6513ae3de20">reshade_overlay</a>
+, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa3be15235cdff3616d2bc387b4f59b729">reshade_screenshot</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa5834c94153020989bee8c23b7b3ea92a">reshade_render_technique</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aac007f1d2c4d1ae4845dcd0e4e3b44abb">reshade_set_effects_state</a>
-, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aac6a481c23c0f5b7bfcde55eb5ed63b74">reshade_set_current_preset_path</a>
 , <br />
-&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aae2b224fd2a7d68fb64acbbb44cd671dd">reshade_reorder_techniques</a>
+&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aac6a481c23c0f5b7bfcde55eb5ed63b74">reshade_set_current_preset_path</a>
+, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aae2b224fd2a7d68fb64acbbb44cd671dd">reshade_reorder_techniques</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aae077aad6c7844337c84a62f60c83a41b">reshade_open_overlay</a>
 , <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa359cda72183a56b569b9d432fead10ec">reshade_overlay_uniform_variable</a>
-, <a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa332c3e50d0712a3de6c974fe0c5d248e">reshade_overlay_technique</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacereshade.html#a1187cd7f6d411c0a2dc648203c7d923aa332c3e50d0712a3de6c974fe0c5d248e">reshade_overlay_technique</a>
 <br />
  }</td></tr>
 <tr class="separator:a1187cd7f6d411c0a2dc648203c7d923a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2074,7 +2078,7 @@ ID3D12GraphicsCommandList::DispatchRays </li>
 <li>
 vkCmdTraceRaysKHR </li>
 </ul>
-<p>Callback function signature: <code>bool (<a class="el" href="structreshade_1_1api_1_1command__list.html" title="A command list, used to enqueue render commands on the CPU, before later executing them in a command ...">api::command_list</a> *cmd_list, <a class="el" href="structreshade_1_1api_1_1resource.html" title="An opaque handle to a resource object (buffer, texture, ...).">api::resource</a> raygen, uint64_t raygen_offset, uint64_t raygen_size, <a class="el" href="structreshade_1_1api_1_1resource.html" title="An opaque handle to a resource object (buffer, texture, ...).">api::resource</a> miss, uint64_t miss_offset, uint64_t miss_size, uint64_t miss_stride, <a class="el" href="structreshade_1_1api_1_1resource.html" title="An opaque handle to a resource object (buffer, texture, ...).">api::resource</a> hit_group, uint64_t hit_group_offset, uint64_t hit_group_size, uint64_t hit_group_stride, <a class="el" href="structreshade_1_1api_1_1resource.html" title="An opaque handle to a resource object (buffer, texture, ...).">api::resource</a> callable, uint64_t callable_offset, uint64_t callable_size, uint64_t callable_stride, uint32_t width, uint32_t height, uint32_t depth)</code></p>
+<p>Callback function signature: <code>bool (<a class="el" href="structreshade_1_1api_1_1command__list.html" title="A command list, used to enqueue render commands on the CPU, before later executing them in a command ...">api::command_list</a> *cmd_list, uint64_t raygen_gpu_address, uint64_t raygen_size, uint64_t miss_gpu_address, uint64_t miss_size, uint64_t miss_stride, uint64_t hit_group_gpu_address, uint64_t hit_group_size, uint64_t hit_group_stride, uint64_t callable_gpu_address, uint64_t callable_size, uint64_t callable_stride, uint32_t width, uint32_t height, uint32_t depth)</code></p>
 <p>To prevent this command from being executed, return <code>true</code>, otherwise return <code>false</code>. In case of D3D12 and Vulkan, the shader handle buffer handles may be zero with the buffers instead referred to via a device address passed in the related offset argument. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a1187cd7f6d411c0a2dc648203c7d923aa3299ec3835b4d48e817b73a6051b5055"></a>draw_or_dispatch_indirect&#160;</td><td class="fielddoc"><p>Called before: </p><ul>
@@ -2412,6 +2416,8 @@ IDirect3DDevice9::EndScene </li>
 <li>
 ID3D10Device::Flush </li>
 <li>
+ID3D11DeviceContext::ExecuteCommandList </li>
+<li>
 ID3D11DeviceContext::Flush </li>
 <li>
 ID3D11DeviceContext3::Flush1 </li>
@@ -2421,6 +2427,22 @@ ID3D12CommandQueue::ExecuteCommandLists </li>
 glFlush </li>
 <li>
 vkQueueSubmit </li>
+<li>
+vkQueueSubmit2 </li>
+</ul>
+<p>Callback function signature: <code>void (<a class="el" href="structreshade_1_1api_1_1command__queue.html" title="A command queue, used to execute command lists on the GPU.">api::command_queue</a> *queue, <a class="el" href="structreshade_1_1api_1_1command__list.html" title="A command list, used to enqueue render commands on the CPU, before later executing them in a command ...">api::command_list</a> *cmd_list)</code></p>
+</td></tr>
+<tr><td class="fieldname"><a id="a1187cd7f6d411c0a2dc648203c7d923aae46dc90d02505906320d1b9dbe650ff0"></a>finish_execute_command_list&#160;</td><td class="fielddoc"><p>Called after a command list was successfully submitted to a command queue, from: </p><ul>
+<li>
+IDirect3DDevice9::EndScene </li>
+<li>
+ID3D11DeviceContext::ExecuteCommandList </li>
+<li>
+ID3D12CommandQueue::ExecuteCommandLists </li>
+<li>
+vkQueueSubmit </li>
+<li>
+vkQueueSubmit2 </li>
 </ul>
 <p>Callback function signature: <code>void (<a class="el" href="structreshade_1_1api_1_1command__queue.html" title="A command queue, used to execute command lists on the GPU.">api::command_queue</a> *queue, <a class="el" href="structreshade_1_1api_1_1command__list.html" title="A command list, used to enqueue render commands on the CPU, before later executing them in a command ...">api::command_list</a> *cmd_list)</code></p>
 </td></tr>

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['api_1040',['api',['../namespacereshade_1_1api.html',1,'reshade']]],
-  ['log_1041',['log',['../namespacereshade_1_1log.html',1,'reshade']]],
-  ['reshade_1042',['reshade',['../namespacereshade.html',1,'']]]
+  ['api_1039',['api',['../namespacereshade_1_1api.html',1,'reshade']]],
+  ['log_1040',['log',['../namespacereshade_1_1log.html',1,'reshade']]],
+  ['reshade_1041',['reshade',['../namespacereshade.html',1,'']]]
 ];

@@ -1,10 +1,9 @@
 var searchData=
 [
-  ['layers_1363',['layers',['../structreshade_1_1api_1_1resource__view__desc.html#a42923c28fb13e23de34c6ac6fa331475',1,'reshade::api::resource_view_desc']]],
-  ['left_1364',['left',['../structreshade_1_1api_1_1rect.html#a39d32ba5f2755e689cc7bbff5577b9ed',1,'reshade::api::rect::left()'],['../structreshade_1_1api_1_1subresource__box.html#a52a94b223969f7e455b7e2d136363238',1,'reshade::api::subresource_box::left()']]],
-  ['levels_1365',['levels',['../structreshade_1_1api_1_1resource__desc.html#a6de7bc82494f15a4cdf3f75fc1a0a46a',1,'reshade::api::resource_desc::levels()'],['../structreshade_1_1api_1_1resource__view__desc.html#ac33487e917003689628d65754fd04e30',1,'reshade::api::resource_view_desc::levels()']]],
-  ['load_5fop_1366',['load_op',['../structreshade_1_1api_1_1render__pass__render__target__desc.html#aa841b5c7e2f69bc0c84140156974c4c7',1,'reshade::api::render_pass_render_target_desc']]],
-  ['location_1367',['location',['../structreshade_1_1api_1_1input__element.html#a659edfe5da82d9634968ca52c5298f1a',1,'reshade::api::input_element']]],
-  ['logic_5fop_1368',['logic_op',['../structreshade_1_1api_1_1blend__desc.html#a9dc70536a1edb05dc531a3a2deb1693f',1,'reshade::api::blend_desc']]],
-  ['logic_5fop_5fenable_1369',['logic_op_enable',['../structreshade_1_1api_1_1blend__desc.html#a19e4e6b554e493db02ec710df5657755',1,'reshade::api::blend_desc']]]
+  ['index_5fcount_1354',['index_count',['../structreshade_1_1api_1_1acceleration__structure__build__input.html#adf25efe0fd6028472c3a6be44a113aaf',1,'reshade::api::acceleration_structure_build_input']]],
+  ['index_5fformat_1355',['index_format',['../structreshade_1_1api_1_1acceleration__structure__build__input.html#ad1e24c09729f233fee2d72d414860f95',1,'reshade::api::acceleration_structure_build_input']]],
+  ['index_5fgpu_5faddress_1356',['index_gpu_address',['../structreshade_1_1api_1_1acceleration__structure__build__input.html#a2eeb7021998754129cd1f481f8db7e9c',1,'reshade::api::acceleration_structure_build_input']]],
+  ['instance_5fstep_5frate_1357',['instance_step_rate',['../structreshade_1_1api_1_1input__element.html#a3114025f9e49110c9c251ede54ae9540',1,'reshade::api::input_element']]],
+  ['instances_1358',['instances',['../structreshade_1_1api_1_1acceleration__structure__build__input.html#a6db8909abb4ce0eae1b7dd9178c9cf0f',1,'reshade::api::acceleration_structure_build_input']]],
+  ['intersection_5fshader_5findex_1359',['intersection_shader_index',['../structreshade_1_1api_1_1shader__group.html#a51d01d1d7cdfc97abd34e9251e32dde0',1,'reshade::api::shader_group']]]
 ];
